@@ -1,0 +1,10 @@
+import { ArrowRight, BrainCircuit, FileAudio, ShieldAlert } from 'lucide-react'
+import type { OutreachAction } from '../domain/demo'
+import { StatusPill } from '../components/StatusPill'
+
+export function SignalWorkspace({ dispatch }: { dispatch: React.Dispatch<OutreachAction> }) {
+  return <div className="view"><section className="hero-row"><div><span className="eyebrow">SYNTHETIC EVIDENCE WORKSPACE</span><h2>Why this signal needs a person</h2><p>Leadership sees de-identified evidence and rationale; source audio stays in restricted role previews.</p></div><StatusPill tone="warn">Possible cluster · not an outbreak declaration</StatusPill></section>
+    <div className="evidence-layout"><section className="panel"><div className="section-heading"><h3>Evidence chain</h3><span className="muted">9 reports · 3 communities</span></div><div className="evidence-timeline"><div><FileAudio /><span><strong>Field evidence captured once</strong><small>Assamese 4 · Bodo 5</small></span></div><div><BrainCircuit /><span><strong>Language + structure prepared</strong><small>7 reviewed · 2 require verification</small></span></div><div><ShieldAlert /><span><strong>Clinical meaning gated</strong><small>Worsening status affects urgency</small></span></div></div><button className="primary" onClick={() => dispatch({ type: 'OPEN_DOCTOR_REVIEW' })}>Open authorized doctor review <ArrowRight size={16} /></button></section>
+    <section className="panel rationale-panel"><span className="eyebrow">AI RATIONALE · DRAFT</span><h3>What the system noticed</h3><ul className="check-list"><li>Seven-day fever-report concentration above illustrative baseline</li><li>Three communities within the same service corridor</li><li>Language confidence varies by Bodo sub-dialect</li><li>No official epidemiological conclusion has been made</li></ul><div className="guardrail"><ShieldAlert /><p><strong>Human decision boundary</strong>An authorized doctor verifies consequential meaning. Leadership decides whether resources move.</p></div></section></div>
+  </div>
+}

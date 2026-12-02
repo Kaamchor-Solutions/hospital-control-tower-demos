@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#18334a" />
+    <meta name="description" content="Three clickable hospital operations prototypes: consent, discharge, and community outreach. Invented data only." />
+    <title>Hospital control tower demos</title>
+    <style>
+      :root { color-scheme: light; --ink: #18232e; --muted: #5c6670; --line: #dfe4e8; --bg: #f5f7f8; }
+      * { box-sizing: border-box; }
+      body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.5; }
+      main { max-width: 1080px; margin: 0 auto; padding: 48px 20px 32px; }
+      .eyebrow { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px; }
+      h1 { font-size: clamp(28px, 4vw, 40px); line-height: 1.15; margin: 0 0 12px; }
+      .lede { font-size: 17px; color: var(--muted); max-width: 680px; margin: 0 0 36px; }
+      .grid { display: grid; gap: 18px; grid-template-columns: 1fr; }
+      @media (min-width: 820px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+      a.card { display: flex; flex-direction: column; gap: 10px; padding: 24px; border-radius: 14px; background: #fff; border: 1px solid var(--line); color: inherit; text-decoration: none; border-top: 5px solid var(--accent); transition: box-shadow .15s ease, transform .15s ease; }
+      a.card:hover, a.card:focus-visible { box-shadow: 0 10px 30px rgba(24,35,46,.12); transform: translateY(-2px); }
+      .card h2 { font-size: 20px; margin: 0; }
+      .card p { margin: 0; color: var(--muted); font-size: 15px; }
+      .card .open { margin-top: auto; font-weight: 600; color: var(--accent); }
+      .tag { font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+      footer { max-width: 1080px; margin: 0 auto; padding: 8px 20px 40px; font-size: 13px; color: var(--muted); }
+      footer p { margin: 6px 0; }
+      footer a { color: inherit; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">Illustrative capability prototypes</p>
+      <h1>Hospital control tower demos</h1>
+      <p class="lede">Three clickable prototypes of how AI can prepare hospital work while people make the decisions. Each runs in the browser on invented cases. Nothing connects to a hospital system, a phone line, or a model.</p>
+      <div class="grid">
+        <a class="card" href="./consent.html" style="--accent: #8d1458">
+          <span class="tag">Consent</span>
+          <h2>Consent Control Tower</h2>
+          <p>Finds consent gaps before surgery, prepares an approved patient explanation in the patient's language, and keeps an evidence bundle of every human decision.</p>
+          <span class="open">Open demo →</span>
+        </a>
+        <a class="card" href="./discharge.html" style="--accent: #18334a">
+          <span class="tag">Discharge</span>
+          <h2>Discharge Command Center</h2>
+          <p>Runs billing, pharmacy, summary, care-plan, and insurance checks in parallel so a doctor's discharge decision turns into a freed bed in minutes.</p>
+          <span class="open">Open demo →</span>
+        </a>
+        <a class="card" href="./outreach/" style="--accent: #123f3c">
+          <span class="tag">Community outreach</span>
+          <h2>SwasthyaMitra outreach</h2>
+          <p>Turns field-worker reports into reviewed community signals, doctor-approved responses, and referrals that are followed through to an outcome.</p>
+          <span class="open">Open demo →</span>
+        </a>
+      </div>
+    </main>
+    <footer>
+      <p>Illustrative capability prototype · No live patient data. Every patient, clinician, and case is invented.</p>
+      <p class="demo-credit"><a href="https://bekaamchor.com/?utm_source=demo&amp;utm_medium=app&amp;utm_campaign=hospital-control-tower-demos" target="_blank" rel="noopener">Demo with invented data. Built by Kaamchor.</a> · <a href="https://github.com/Kaamchor-Solutions/demos" target="_blank" rel="noopener">More demos</a></p>
+    </footer>
+  </body>
+</html>
